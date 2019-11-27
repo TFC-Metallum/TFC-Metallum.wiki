@@ -1,0 +1,1 @@
+This page is to list all ores and metals
