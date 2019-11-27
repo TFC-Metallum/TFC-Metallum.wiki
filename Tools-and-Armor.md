@@ -1,0 +1,1 @@
+list metals that can make tools and armors
