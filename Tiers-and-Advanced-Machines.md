@@ -1,0 +1,1 @@
+talk about casting tiers, tfc tiers and advanced tier
